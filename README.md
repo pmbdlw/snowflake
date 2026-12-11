@@ -47,3 +47,7 @@ gofmt -l . && go vet ./... && golangci-lint run
 go test -race -count=1 -coverpkg=./... ./...
 go test -run x -bench . ./test
 ```
+
+## 许可
+
+MIT，见 [LICENSE](LICENSE)。
